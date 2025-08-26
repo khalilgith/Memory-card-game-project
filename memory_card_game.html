@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Card Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <h1>🧠 Memory Card Game</h1>
+        </div>
+        <div class="stats">
+            <div class="stat">
+                <h3>TIME</h3>
+                <div class="value" id="timer">00:00</div>
+            </div>
+            <div class="stat">
+                <h3>MOVES</h3>
+                <div class="value" id="moves">0</div>
+            </div>
+            <div class="stat">
+                <h3>PAIRS</h3>
+                <div class="value" id="pairs">0/8</div>
+            </div>
+        </div>
+        <div class="game-board" id="gameBoard"></div>
+        <div class="controls">
+            <button class="btn" onclick="startNewGame()">New Game</button>
+            <button class="btn" onclick="restartGame()">Restart</button>
+        </div>
+    </div>
+    <div class="modal" id="winModal">
+        <div class="modal-content">
+            <h2>🎉 Congratulations!</h2>
+            <p>You completed the game!</p>
+            <p><strong>Time:</strong> <span id="finalTime"></span></p>
+            <p><strong>Moves:</strong> <span id="finalMoves"></span></p>
+            <button class="btn" onclick="closeModal()">Play Again</button>
+        </div>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
